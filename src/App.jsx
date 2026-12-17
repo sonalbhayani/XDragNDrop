@@ -62,7 +62,7 @@ function App() {
           </h1>
 
           <p className="text-gray-500 mt-2">
-            Drag any number to rearrange the order.
+           Drag the boxes to reorder the digits 0–9.
           </p>
         </header>
 
@@ -101,7 +101,7 @@ function App() {
 
         {/* Footer */}
         <footer className="text-center mt-8 text-sm text-gray-500">
-          Tip: Drag and drop numbers to change their positions.
+          Tip: Try reordering to make 0123456789 or reverse it!
         </footer>
 
       </div>
