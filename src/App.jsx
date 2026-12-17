@@ -58,7 +58,7 @@ function App() {
         {/* Header */}
         <header className="text-center mb-8">
           <h1 className="text-3xl font-bold text-gray-800">
-            Drag & Drop Numbers
+            Drag & Drop Digits
           </h1>
 
           <p className="text-gray-500 mt-2">
